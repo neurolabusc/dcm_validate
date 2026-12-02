@@ -37,7 +37,7 @@ python catalog_datasets.py
 
 ## Catalog
 
-Below is a comprehensive list of the included repositories. The Manufacturer refers to Canon (C), General Electric (G), Philips (P), Siemens (S), and United Imaging Healthcare (U).
+Below is a comprehensive list of the included repositories. The Manufacturer refers to Canon (C), General Electric (G), Philips (P), Siemens (S), United Imaging Healthcare (U), Elekta (E) and Varian (V).
 
 | Repository Name                                                             | Manufacturer   | Comments                                                                  |
 |-----------------------------------------------------------------------------|----------------|---------------------------------------------------------------------------|
@@ -55,6 +55,7 @@ Below is a comprehensive list of the included repositories. The Manufacturer ref
 | [`dcm_qa_deident`](https://github.com/neurolabusc/dcm_qa_deident)           | S              | De-identification method parameters                                       |
 | [`dcm_qa_dti`](https://github.com/neurolabusc/dcm_qa_dti)                   | S              | Diffusion directions with various slice angulations                       |
 | [`dcm_qa_dixon`](https://github.com/neurolabusc/dcm_qa_dixon)               | P              | Philips Dixon water/fat/in-phase/out-of-phase and R12 multi-echo          |
+| [`dcm_qa_elekta`](https://github.com/neurolabusc/dcm_qa_elekta)             | E              | Elekta GammaPlan RT Dose (descending GridFrameOffsetVector)               |
 | [`dcm_qa_enh`](https://github.com/neurolabusc/dcm_qa_enh)                   | C, P, S        | Enhanced DICOM                                                            |
 | [`dcm_qa_enh_compressed`](https://github.com/neurolabusc/dcm_qa_enh_compressed) | C, P   | Enhanced DICOM under JPEG-LS, JPEG 2000, RLE and JPEG lossless transfer syntaxes |
 | [`dcm_qa_ep3d`](https://github.com/neurolabusc/dcm_qa_ep3d)                 | S              | DZNE 3D-EPI volume TR, multi-shot and multi-echo (XA60 enhanced)          |
@@ -85,6 +86,7 @@ Below is a comprehensive list of the included repositories. The Manufacturer ref
 | [`dcm_qa_trt`](https://github.com/neurolabusc/dcm_qa_trt)                   | G              | Total Readout Time                                                        |
 | [`dcm_qa_ts`](https://github.com/neurolabusc/dcm_qa_ts)                     | S              | Various DICOM transfer syntaxes                                           |
 | [`dcm_qa_uih`](https://github.com/neurolabusc/dcm_qa_uih)                   | U              | United Imaging Healthcare ("UIH") MRI scanners                            |
+| [`dcm_qa_varian`](https://github.com/neurolabusc/dcm_qa_varian)             | V              | Varian ARIA RT Dose (unsigned 32-bit, ascending offsets)                  |
 | [`dcm_qa_xa30`](https://github.com/neurolabusc/dcm_qa_xa30)                 | S              | Siemens XA30 enhanced DICOMs                                              |
 | [`dcm_qa_xa30i`](https://github.com/neurolabusc/dcm_qa_xa30i)               | S              | Siemens XA30 classic (interoperability) DICOM                             |
 

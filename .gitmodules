@@ -145,3 +145,9 @@
 [submodule "dcm_qa_seg"]
 	path = dcm_qa_seg
 	url = git@github.com:neurolabusc/dcm_qa_seg.git
+[submodule "dcm_qa_varian"]
+	path = dcm_qa_varian
+	url = git@github.com:neurolabusc/dcm_qa_varian.git
+[submodule "dcm_qa_elekta"]
+	path = dcm_qa_elekta
+	url = git@github.com:neurolabusc/dcm_qa_elekta.git
