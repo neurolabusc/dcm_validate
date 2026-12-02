@@ -37,7 +37,7 @@ python catalog_datasets.py
 
 ## Catalog
 
-Below is a comprehensive list of the included repositories. The Manufacturer refers to Canon (C), General Electric (G), Philips (P), Siemens (S), United Imaging Healthcare (U), Elekta (E) and Varian (V).
+Below is a comprehensive list of the included repositories. The Manufacturer refers to Canon (C), General Electric (G), Philips (P), Siemens (S), United Imaging Healthcare (U), Hitachi/FUJIFILM (H), Elekta (E) and Varian (V).
 
 | Repository Name                                                             | Manufacturer   | Comments                                                                  |
 |-----------------------------------------------------------------------------|----------------|---------------------------------------------------------------------------|
@@ -62,6 +62,7 @@ Below is a comprehensive list of the included repositories. The Manufacturer ref
 | [`dcm_qa_fmap`](https://github.com/neurolabusc/dcm_qa_fmap)                 | G, S           | Field mapping                                                             |
 | [`dcm_qa_frag`](https://github.com/neurolabusc/dcm_qa_frag)                 | S              | Multi-fragment encapsulated (JPEG Lossless, JPEG2000) DICOMs              |
 | [`dcm_qa_ge`](https://github.com/neurolabusc/dcm_qa_ge)                     | G              | Slice timing, acquisition acceleration                                    |
+| [`dcm_qa_idc`](https://github.com/neurolabusc/dcm_qa_idc)                   | G, H, S        | NCI Imaging Data Commons: signed 13-bit CT, projections, deflate, SEG LABELMAP |
 | [`dcm_qa_jpg`](https://github.com/neurolabusc/dcm_qa_jpg)                   | S              | JPEG decoding: SOF3 component IDs, multi-file offsets, Extended JPEG, fragments (issue 1054) |
 | [`dcm_qa_me`](https://github.com/neurolabusc/dcm_qa_me)                     | S              | Multi-echo sequences                                                      |
 | [`dcm_qa_mosaic`](https://github.com/neurolabusc/dcm_qa_mosaic)             | S              | Mosaic images with recommended and deprecated image numbering             |
