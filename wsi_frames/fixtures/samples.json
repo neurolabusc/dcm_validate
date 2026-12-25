@@ -59,6 +59,55 @@
   "samplesSha256": "84bb80d18f822ce39f830c9d757095ff0ba55d9be0b6b035d78425f392fc1d6a",
   "rgbaSha256": "2f7a7e427ea2d46179667638e378a333d83bf131a2f6e0f6256ed28983e9c4c7"
  },
+ "c3_mono8": {
+  "file": "c3_mono8.jpg",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 8,
+  "samplesSha256": "3c970c08e03b1a915ed603f2151daa068a74558cfb69f37b5edfdb698f7cd166",
+  "rgbaSha256": "2f7a7e427ea2d46179667638e378a333d83bf131a2f6e0f6256ed28983e9c4c7"
+ },
+ "c3_mono16": {
+  "file": "c3_mono16.jpg",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 16,
+  "samplesSha256": "84bb80d18f822ce39f830c9d757095ff0ba55d9be0b6b035d78425f392fc1d6a",
+  "rgbaSha256": "2f7a7e427ea2d46179667638e378a333d83bf131a2f6e0f6256ed28983e9c4c7"
+ },
+ "c3_sv6": {
+  "file": "c3_sv6.jpg",
+  "photometric": "MONOCHROME2",
+  "width": 2,
+  "height": 2,
+  "components": 1,
+  "bitsStored": 16,
+  "samplesSha256": "49c4174abdfc839af4a8d49186bad614650be1ebfd9a912ccf62cec261c74e18",
+  "rgbaSha256": "d2626e8d2bdb01db486c6d0fd98e090d31bac8594d403de0509c88dc1178510d"
+ },
+ "c3_pt1": {
+  "file": "c3_pt1.jpg",
+  "photometric": "MONOCHROME2",
+  "width": 2,
+  "height": 2,
+  "components": 1,
+  "bitsStored": 16,
+  "samplesSha256": "49c4174abdfc839af4a8d49186bad614650be1ebfd9a912ccf62cec261c74e18",
+  "rgbaSha256": "d2626e8d2bdb01db486c6d0fd98e090d31bac8594d403de0509c88dc1178510d"
+ },
+ "c3_cut": {
+  "file": "c3_cut.jpg",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 16,
+  "status": "decode-error"
+ },
  "j2k_mono12_m1": {
   "file": "j2k_mono12.j2k",
   "photometric": "MONOCHROME1",
@@ -129,6 +178,35 @@
   "samplesSha256": "0ef0fcb4930d2bfd29d52e697e827c493358185b55137e31d3dd0ae28237cb06",
   "rgbaSha256": "6708cd3fff9d7897c888034751690f1606ec39a2d8c29da1ecb59d5bb7d4a587"
  },
+ "c3_rgb8": {
+  "file": "c3_rgb8.jpg",
+  "photometric": "RGB",
+  "width": 67,
+  "height": 45,
+  "components": 3,
+  "bitsStored": 8,
+  "samplesSha256": "6b443433a152e5f26afa5a49bfb58e56d541e7e58e53ac05d02eacbc94c0fc26",
+  "rgbaSha256": "4a9e2847f1b529799aa888fab98f154f8e3a76053b17dc49bf64d5ea88807dfa"
+ },
+ "c3_ybr8": {
+  "file": "c3_rgb8.jpg",
+  "photometric": "YBR_FULL",
+  "width": 67,
+  "height": 45,
+  "components": 3,
+  "bitsStored": 8,
+  "samplesSha256": "0ef0fcb4930d2bfd29d52e697e827c493358185b55137e31d3dd0ae28237cb06",
+  "rgbaSha256": "6708cd3fff9d7897c888034751690f1606ec39a2d8c29da1ecb59d5bb7d4a587"
+ },
+ "c3_scans": {
+  "file": "c3_scans.jpg",
+  "photometric": "RGB",
+  "width": 67,
+  "height": 45,
+  "components": 3,
+  "bitsStored": 8,
+  "status": "decode-error"
+ },
  "jls_mono12_near": {
   "file": "jls_mono12_near.jls",
   "photometric": "MONOCHROME2",
@@ -140,6 +218,52 @@
   "source": "jls_mono12_near.src",
   "samplesSha256": "fb1623ffc0e954a3d3df4bae3487b676d2a0d70b170e2eb6cad41e3180a3ee66",
   "rgbaSha256": "e46bc01c011ddf4a2e0ea0f231eecc68e9ea066539c82ee1315694070b7b8248"
+ },
+ "c3_two_headers": {
+  "file": "c3_two_headers.jpg",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 16,
+  "status": "decode-error"
+ },
+ "j2k_tiles": {
+  "file": "j2k_tiles.j2k",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 8,
+  "samplesSha256": "3c970c08e03b1a915ed603f2151daa068a74558cfb69f37b5edfdb698f7cd166",
+  "rgbaSha256": "2f7a7e427ea2d46179667638e378a333d83bf131a2f6e0f6256ed28983e9c4c7"
+ },
+ "j2k_tile_missing": {
+  "file": "j2k_tile_missing.j2k",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 8,
+  "status": "decode-error"
+ },
+ "j2k_part_missing": {
+  "file": "j2k_part_missing.j2k",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 8,
+  "status": "decode-error"
+ },
+ "j2k_tiles_1x1": {
+  "file": "j2k_tiles_1x1.j2k",
+  "photometric": "MONOCHROME2",
+  "width": 67,
+  "height": 45,
+  "components": 1,
+  "bitsStored": 8,
+  "status": "too-large"
  },
  "j2k_signed16": {
   "file": "j2k_signed16.j2k",

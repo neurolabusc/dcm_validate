@@ -1,4 +1,4 @@
-"""JPEG lossless, JPEG 2000 and JPEG-LS frames whose DICOM Rows/Columns/BitsAllocated disagree with the codestream must fail cleanly, with no image output. Needs pydicom >= 3 (generate_frames number_of_frames)."""
+"""JPEG lossless, JPEG 2000 and JPEG-LS frames whose DICOM Rows/Columns/BitsAllocated disagree with the codestream must fail cleanly, with no image output; so must JPEG 2000 with a missing tile. Needs pydicom >= 3 (generate_frames number_of_frames)."""
 import subprocess
 import sys
 import tempfile
@@ -32,6 +32,12 @@ def j2k_siz_wrap(d):
     d.PixelData = encapsulate([bytes(cs)], has_bot=False)
 
 
+def j2k_tile_missing(d):
+    # one tile-part of a four-tile image dropped: OpenJPEG alone succeeds and leaves a gap
+    d.PixelData = encapsulate([(root / 'wsi_frames/fixtures/j2k_tile_missing.j2k').read_bytes()], has_bot=False)
+    d.Rows, d.Columns, d.BitsAllocated, d.BitsStored, d.HighBit, d.PixelRepresentation = 45, 67, 8, 8, 7, 0
+
+
 root = Path(__file__).parent
 cases = [
     # (name, source, edits, path exercised)
@@ -43,6 +49,7 @@ cases = [
     ('j2k_single', 'dcm_qa_ts/In/9.dcm', {'Rows': 385}, 'JPEG 2000 single frame'),
     ('j2k_frames', 'dcm_qa_enh_compressed/In/j2k/philips_asl.dcm', {'Rows': 81}, 'JPEG 2000 multi-frame loop'),
     ('j2k_siz_wrap', 'dcm_qa_ts/In/9.dcm', j2k_siz_wrap, 'JPEG 2000 codestream size wraps 32 bits, refused before decoding'),
+    ('j2k_tile_missing', 'dcm_qa_ts/In/9.dcm', j2k_tile_missing, 'JPEG 2000 with a missing tile'),
     ('jls_single', 'dcm_qa_ts/In/8.dcm', {'Rows': 385}, 'JPEG-LS single frame'),
     ('jls_frames', 'dcm_qa_enh_compressed/In/jpegls/philips_asl.dcm', {'Rows': 81}, 'JPEG-LS multi-frame loop'),
     ('j2k_one_codestream', 'dcm_qa_enh_compressed/In/j2k/philips_asl.dcm', first_frame_only, 'JPEG 2000 multi-frame header, one codestream'),
@@ -72,7 +79,7 @@ for name, source, edits, path in cases:
             if control:
                 ok = run.returncode == 0 and len(images) > 0
             else:
-                ok = run.returncode not in (0, -6, -11) and 'Sanitizer' not in output and not images and not sidecars and any(m in output for m in ('does not match DICOM', 'holds one frame', 'decodes to'))
+                ok = run.returncode not in (0, -6, -11) and 'Sanitizer' not in output and not images and not sidecars and any(m in output for m in ('does not match DICOM', 'holds one frame', 'decodes to', 'missing tiles'))
             label = f"{name}{' (control)' if control else ''}"
             print(f"{'PASS' if ok else 'FAIL'}: {label}: {path}")
             if not ok:
