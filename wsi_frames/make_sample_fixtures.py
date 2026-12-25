@@ -178,6 +178,10 @@ def main():
         add('c3_sv6', 'c3_sv6.jpg', a, 16, 'MONOCHROME2')
         dcmtk('dcmcjpeg', a, 16, out_dir / 'c3_pt1.jpg', tmp, 'MONOCHROME2', ['+el', '+sv', '1', '+pt', '1'])
         add('c3_pt1', 'c3_pt1.jpg', a, 16, 'MONOCHROME2')
+        g = np.random.default_rng(1)  # 8192 pixels or more: two samples per lookup. Spikes among short codes expose a skipped refill
+        a = np.where(g.random((96, 96, 1)) < 0.05, g.integers(0, 65536, (96, 96, 1)), 30000 + g.integers(0, 9, (96, 96, 1)))
+        dcmtk('dcmcjpeg', a, 16, out_dir / 'c3_spikes16.jpg', tmp, 'MONOCHROME2', [])
+        add('c3_spikes16', 'c3_spikes16.jpg', a, 16, 'MONOCHROME2')
         c3 = (out_dir / 'c3_mono16.jpg').read_bytes()
         (out_dir / 'c3_cut.jpg').write_bytes(c3[:len(c3) // 2] + b'\xff\xd9')
         add('c3_cut', 'c3_cut.jpg', gradient(16, 1), 16, 'MONOCHROME2', status='decode-error')

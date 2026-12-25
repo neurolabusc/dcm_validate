@@ -25,6 +25,7 @@ Synthetic 67×45 gradients (CC0-1.0), written by `../make_sample_fixtures.py`, w
 | `jls_rgb12_planar.jls` | `../encode_jls` | interleave mode None (planar), which `dcmcjpls` cannot write; 12-bit because that encoder writes invalid 15–16-bit planar streams |
 | `jls_mono12_near.jls` + `.src` | `dcmcjpls +en +md 2` | near-lossless: hashes from the native decoder (JS compares WASM with native); `check_samples.py` checks them within `near` (2) of `.src` |
 | `c3_mono{8,16}.jpg`, `c3_rgb8.jpg` | DCMTK `dcmcjpeg` (default, SV1) | lossless JPEG (SOF3), decoded as planes; `c3_ybr8` reads the RGB file as YBR_FULL |
+| `c3_spikes16.jpg` | `dcmcjpeg` (default, SV1) | 96×96, smooth with random spikes: large enough for the decoder's pair table, and long codes after short ones need a full bit buffer |
 | `c3_sv6.jpg` | `dcmcjpeg +el +sv 6` | 2×2, predictor 6 with samples above 32767: neighbours are unsigned (T.81 H.1) |
 | `c3_pt1.jpg` | `dcmcjpeg +el +sv 1 +pt 1` | the same 2×2 (even values), point transform 1 |
 | `c3_scans.jpg`, `c3_cut.jpg` | `cjpeg -scans`; `c3_mono16.jpg` cut, EOI added | one scan per component, scan cut short: refused as `decode-error`, never approximate pixels |

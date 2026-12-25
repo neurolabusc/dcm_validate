@@ -99,6 +99,16 @@
   "samplesSha256": "49c4174abdfc839af4a8d49186bad614650be1ebfd9a912ccf62cec261c74e18",
   "rgbaSha256": "d2626e8d2bdb01db486c6d0fd98e090d31bac8594d403de0509c88dc1178510d"
  },
+ "c3_spikes16": {
+  "file": "c3_spikes16.jpg",
+  "photometric": "MONOCHROME2",
+  "width": 96,
+  "height": 96,
+  "components": 1,
+  "bitsStored": 16,
+  "samplesSha256": "29aa33ad1f8751c9475e0e690236d9813da8164bcaab5305c7113ef7fa7afc9b",
+  "rgbaSha256": "75f1f5b616637325091be13682eeab9f74b61b5907a31518dce58be78788bc26"
+ },
  "c3_cut": {
   "file": "c3_cut.jpg",
   "photometric": "MONOCHROME2",
